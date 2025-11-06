@@ -2,8 +2,10 @@ package ru.netology.domain;
 
 public class Post {
 
+    //my fields
+
     private int id;
-    private int authorId;
+    private int authorId;  //from_id
     private String avatarUrl;
     private boolean isVerified;
     private String authorProfileUrl;
@@ -13,7 +15,31 @@ public class Post {
     private int sharingCount;
     private String postDate;
 
-    
+    //vk fields
+    private int ownerId;
+    private int createdBy;
+    private int replyOwnerId;
+    private int replyPostId;
+    private int friendsOnly;
+    private Comment comment;
+    private Like like;
+    private Repost repost;
+    private View view;
+    private Copyright copyright;
+    private String postType;
+    private Source source;
+    private Geo geo;
+    private int signerId;
+    private int canPin;
+    private int canDelete;
+    private int canEdit;
+    private int isPinned;
+    private int markedAsAds;
+    private boolean isFavourite;
+    private Donut donut;
+    private int postponedId;
+
+
     public int getId() {
         return id;
     }
